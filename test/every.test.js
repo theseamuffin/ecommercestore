@@ -21,7 +21,7 @@ describe("(Phase 1 planned tests: every", () => {
     it("Every-06 returns true when the array is undefined", () => {
         expect(every(undefined, Boolean)).to.equal(true);
     });
-    it("Every-06 returns false when the first element fails", () => {
+    it("Every-07 returns false when the first element fails", () => {
         expect(every([0,1,2], Boolean)).to.equal(false);
     });
 });
