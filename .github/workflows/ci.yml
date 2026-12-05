@@ -28,10 +28,17 @@ jobs:
         run: npm ci
 
       - name: Run tests with coverage
+        id: tests
+        continue-on-error: true
         run: npm run coverage
       
       - name: Publish to Coveralls
+        if: always() && steps.tests.outcome != 'skipped'
         uses: coverallsapp/github-action@v2
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path-to-lcov: ./coverage/lcov.info
+
+      - name: Fail if tests failed
+        if: steps.tests.outcome == 'failure'
+        run: exit 1
