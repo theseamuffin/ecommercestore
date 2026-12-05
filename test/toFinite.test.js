@@ -39,13 +39,13 @@ describe("([ticket name] Finite number ", () => {
         expect(toFinite(Symbol("a"))).to.equal(0);
         expect(toFinite(Object(Symbol("a")))).to.equal(0);
     });
-    it("Finite-11 converts a binary string", ()=> {
+    it("Finite-12 converts a binary string", ()=> {
         expect(toFinite("0b101")).to.equal(5);
     });
-    it("Finite-12 converts an octal string", ()=> {
+    it("Finite-13 converts an octal string", ()=> {
         expect(toFinite("0o25")).to.equal(21);
     });
-    it("Finite-13 converts a signed hex string", ()=> {
+    it("Finite-14 converts a signed hex string", ()=> {
         expect(toFinite("-0x1")).to.equal(0);
     });
 });
