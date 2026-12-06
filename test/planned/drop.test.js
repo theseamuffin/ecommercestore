@@ -1,4 +1,5 @@
 import { expect } from "chai"
+import * as td from "testdouble"
 import drop from "../../src/drop.js"
 
 describe("Phase 1 planned tests: drop", () => {
@@ -32,5 +33,31 @@ describe("Phase 1 planned tests: drop", () => {
 
     it("Drop-08 use decimal count", () => {
         expect(drop([1, 2, 3, 4], 2.8)).to.deep.equal([3, 4])
+    })
+})
+
+describe("drop - isolated unit tests with stubbed dependencies", () => {
+    let sliceStub
+    let toIntegerStub
+    let SUT
+
+    beforeEach(async function () {
+        sliceStub = await td.replaceEsm("../../src/slice.js")
+        toIntegerStub = await td.replaceEsm("../../src/toInteger.js")
+        SUT = await import("../../src/drop.js")
+    })
+
+    afterEach(function () {
+        td.reset()
+    })
+
+    it("passes the converted count and array length to slice", () => {
+        const array = [1, 2, 3]
+        const sliceResult = ["stubbed slice result"]
+
+        td.when(toIntegerStub.default(1.8)).thenReturn(2)
+        td.when(sliceStub.default(array, 2, 3)).thenReturn(sliceResult)
+
+        expect(SUT.default(array, 1.8)).to.equal(sliceResult)
     })
 })
