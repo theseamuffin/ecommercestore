@@ -29,6 +29,9 @@ Node.js, npm, Mocha, Chai, c8(coverage),GitHub Actions, Coveralls, GitHub
 ## Team
 Meri & Ej
 
+## Badges
+[![Coverage Status](https://coveralls.io/repos/github/theseamuffin/ecommercestore/badge.svg)](https://coveralls.io/github/theseamuffin/ecommercestore)
+
 ## Purpose of this repository
 
 This is a project template for students participating in Software Testing course
