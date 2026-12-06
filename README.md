@@ -30,7 +30,7 @@ Node.js, npm, Mocha, Chai, c8(coverage),GitHub Actions, Coveralls, GitHub
 Meri & Ej
 
 ## Badges
-[![Coverage Status](https://coveralls.io/repos/github/theseamuffin/ecommercestore/badge.svg)](https://coveralls.io/github/theseamuffin/ecommercestore)
+[![Coverage Status](https://coveralls.io/repos/github/theseamuffin/ecommercestore/badge.svg?branch=main)](https://coveralls.io/github/theseamuffin/ecommercestore?branch=main)
 
 ## Purpose of this repository
 
