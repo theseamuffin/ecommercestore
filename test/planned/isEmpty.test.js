@@ -31,4 +31,14 @@ describe("isEmpty - basic behavior unit tests", () => {
         expect(isEmpty(new Set())).to.equal(true)
         expect(isEmpty(new Set([1]))).to.equal(false)
     })
+
+    it("IsEmpty-07 treats numbers and booleans as empty", () => {
+        expect(isEmpty(1)).to.equal(true)
+        expect(isEmpty(true)).to.equal(true)
+    })
+
+    it("IsEmpty-08 ignores inherited properties", () => {
+        const object = Object.create({ inherited: "value" })
+        expect(isEmpty(object)).to.equal(true)
+    })
 })
