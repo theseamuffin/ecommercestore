@@ -2,7 +2,7 @@ import {describe, it} from "mocha";
 import { expect } from "chai"
 import reduce from "../../src/reduce.js"
 
-describe("([ticket name] Sum of all numbers in an array ", () => {
+describe("reduce - basic behavior unit tests", () => {
     it("Reduce-01 returns the sum of all numbers in an array", ()=> {
         expect(reduce([1,2,3],(sum,n)=> sum +n, 0)).to.equal(6);
     });

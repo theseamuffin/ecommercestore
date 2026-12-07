@@ -2,7 +2,7 @@ import {describe, it} from "mocha";
 import { expect } from "chai"
 import get from "../../src/get.js"
 
-describe("Phase 1 planned tests: get", () => {
+describe("get - basic behavior unit tests", () => {
     it("Get-01 returns the value from a dot separated string path", ()=> {
         const object = { 'a': { 'b': { 'c': 3 } }};
         expect(get(object, "a.b.c")).to.equal(3);

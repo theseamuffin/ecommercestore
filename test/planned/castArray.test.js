@@ -2,7 +2,7 @@ import {describe, it} from "mocha";
 import { expect } from "chai"
 import castArray from "../../src/castArray.js"
 
-describe("(Phase 1 planned tests: castArray ", () => {
+describe("castArray - basic behavior unit tests", () => {
     it("CastArray-01 wraps a number in an array", ()=> {
         expect(castArray(1)).to.deep.equal([1]);
     });

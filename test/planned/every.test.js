@@ -2,7 +2,7 @@ import {describe, it} from "mocha";
 import { expect } from "chai"
 import every from "../../src/every.js"
 
-describe("(Phase 1 planned tests: every", () => {
+describe("every - basic behavior unit tests", () => {
     it("Every-01 returns true, when all values evaluate to true", () => {
         expect(every([true,1,"hello"], Boolean)).to.equal(true);
     });

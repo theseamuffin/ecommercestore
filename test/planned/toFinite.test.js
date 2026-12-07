@@ -2,7 +2,8 @@ import {describe, it} from "mocha";
 import { expect } from "chai"
 import toFinite from "../../src/toFinite.js"
 
-describe("([ticket name] Finite number ", () => {
+
+describe("toFinite - basic behavior unit tests", () => {
     it("Finite-01 returns a finite number unchanged", ()=> {
         expect(toFinite(3.2)).to.equal(3.2);
     });
